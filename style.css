@@ -186,18 +186,18 @@ footer { padding: 40px 0 56px; border-top: 1px solid var(--line); color: var(--m
 
 /* ---------- Résumé page ---------- */
 body.resume { background: #ece3d6; }
-.sheet { max-width: 8.5in; margin: 24px auto; background: #fff; padding: 0.6in 0.7in; box-shadow: 0 2px 18px rgba(43, 34, 32, 0.12); font-size: 10.5pt; line-height: 1.45; }
-.sheet h1 { font-size: 26pt; margin: 0; }
-.sheet .headline { color: var(--terracotta-dark); font-weight: 600; margin: 4px 0 6px; }
-.sheet .contact { color: var(--muted); font-size: 9.5pt; margin: 0 0 14px; padding-bottom: 12px; border-bottom: 2px solid var(--terracotta); }
-.sheet h2 { font-size: 11pt; text-transform: uppercase; letter-spacing: 0.12em; margin: 16px 0 8px; color: var(--terracotta-dark); font-family: var(--sans); font-weight: 700; }
+.sheet { max-width: 8.5in; margin: 24px auto; background: #fff; padding: 0.55in 0.65in; box-shadow: 0 2px 18px rgba(43, 34, 32, 0.12); font-size: 9.7pt; line-height: 1.35; }
+.sheet h1 { font-size: 24pt; margin: 0; }
+.sheet .headline { color: var(--terracotta-dark); font-weight: 600; margin: 3px 0 5px; }
+.sheet .contact { color: var(--muted); font-size: 9pt; margin: 0 0 10px; padding-bottom: 9px; border-bottom: 2px solid var(--terracotta); }
+.sheet h2 { font-size: 10pt; text-transform: uppercase; letter-spacing: 0.1em; margin: 11px 0 6px; color: var(--terracotta-dark); font-family: var(--sans); font-weight: 700; }
 .sheet h2::after { display: none; }
-.sheet .rjob { margin-bottom: 11px; break-inside: avoid; }
+.sheet .rjob { margin-bottom: 7px; break-inside: avoid; }
 .sheet .rhead { display: flex; justify-content: space-between; gap: 12px; font-weight: 600; }
 .sheet .rhead span:last-child { font-weight: 400; color: var(--muted); white-space: nowrap; }
-.sheet .rorg { color: var(--terracotta-dark); font-size: 10pt; }
-.sheet ul { margin: 4px 0 0; padding-left: 17px; }
-.sheet li { margin-bottom: 2px; }
+.sheet .rorg { color: var(--terracotta-dark); font-size: 9.3pt; }
+.sheet ul { margin: 3px 0 0; padding-left: 16px; }
+.sheet li { margin-bottom: 1px; }
 .sheet .skills { color: var(--ink); }
 .toolbar { max-width: 8.5in; margin: 16px auto 0; padding: 0 4px; display: flex; justify-content: space-between; font-size: 0.9rem; }
 
